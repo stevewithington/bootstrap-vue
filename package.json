@@ -61,7 +61,7 @@
     "postinstall": "opencollective postinstall || exit 0"
   },
   "dependencies": {
-    "bootstrap": "^4.0.0",
+    "bootstrap": "^5.0.0",
     "lodash.startcase": "^4.4.0",
     "opencollective": "^1.0.3",
     "popper.js": "^1.12.9",
@@ -86,7 +86,7 @@
     "eslint-plugin-promise": "^3.6.0",
     "eslint-plugin-standard": "^3.0.1",
     "eslint-plugin-vue": "^4.2.0",
-    "gh-pages": "^1.1.0",
+    "gh-pages": "^6.3.0",
     "highlight-loader": "^0.7.2",
     "highlightjs": "^9.8.0",
     "html-loader": "^0.5.4",
@@ -95,8 +95,8 @@
     "lodash": "^4.17.4",
     "markdown-loader": "^2.0.2",
     "marked": "^0.3.12",
-    "nuxt": "^1.4.0",
-    "rollup": "^0.54.0",
+    "nuxt": "^3.21.6",
+    "rollup": "^2.80.0",
     "rollup-plugin-babel": "^3.0.3",
     "rollup-plugin-commonjs": "^8.3.0",
     "rollup-plugin-css-porter": "^0.1.2",
